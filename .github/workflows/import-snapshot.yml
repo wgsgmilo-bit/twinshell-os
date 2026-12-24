@@ -21,6 +21,7 @@ jobs:
           unzip -t /tmp/twinshell-snapshot.zip >/dev/null
           rm -rf /tmp/twinshell-snapshot && mkdir -p /tmp/twinshell-snapshot
           unzip -q /tmp/twinshell-snapshot.zip -d /tmp/twinshell-snapshot
+          rm -rf /tmp/twinshell-snapshot/.git /tmp/twinshell-snapshot/.github
       - name: Commit project files
         run: |
           set -euo pipefail
