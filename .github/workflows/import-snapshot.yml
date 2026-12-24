@@ -1,0 +1,34 @@
+name: Import project snapshot
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Download and unpack the snapshot
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 5 --retry-delay 5 -A "Mozilla/5.0" -X POST \
+            -o /tmp/twinshell-snapshot.zip "https://temp.sh/uqBTH/twinshell-snapshot.zip"
+          unzip -t /tmp/twinshell-snapshot.zip >/dev/null
+          rm -rf /tmp/twinshell-snapshot && mkdir -p /tmp/twinshell-snapshot
+          unzip -q /tmp/twinshell-snapshot.zip -d /tmp/twinshell-snapshot
+      - name: Commit project files
+        run: |
+          set -euo pipefail
+          shopt -s dotglob
+          cp -a /tmp/twinshell-snapshot/* ./
+          rm -f .github/workflows/import-snapshot.yml
+          git config user.name "TwiShell Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "feat: add TwiShell OS v0.1.0 site, live shell, Android preview and preview APK"
+          git push origin HEAD:main
