@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Top screen: coral bar with eye and camera pill -->
+    <path
+        android:fillColor="#F2555A"
+        android:pathData="M29,30 H79 A5,5 0 0 1 84,35 V43 A5,5 0 0 1 79,48 H29 A5,5 0 0 1 24,43 V35 A5,5 0 0 1 29,30 Z" />
+    <!-- Bottom screen: mint bar -->
+    <path
+        android:fillColor="#27B8A5"
+        android:pathData="M29,58 H79 A5,5 0 0 1 84,63 V71 A5,5 0 0 1 79,76 H29 A5,5 0 0 1 24,71 V63 A5,5 0 0 1 29,58 Z" />
+    <!-- White details -->
+    <path
+        android:fillColor="#FFF9EF"
+        android:pathData="M31,39 a3,3 0 1 0 6,0 a3,3 0 1 0 -6,0 Z M60,36.5 H73 A3,3 0 0 1 73,42.5 H60 A3,3 0 0 1 60,36.5 Z" />
+    <!-- Three dark pixels on the bottom bar -->
+    <path
+        android:fillColor="#1B1B2F"
+        android:pathData="M37.5,64 H41.5 A1.5,1.5 0 0 1 43,65.5 V69.5 A1.5,1.5 0 0 1 41.5,71 H37.5 A1.5,1.5 0 0 1 36,69.5 V65.5 A1.5,1.5 0 0 1 37.5,64 Z M52.5,64 H56.5 A1.5,1.5 0 0 1 58,65.5 V69.5 A1.5,1.5 0 0 1 56.5,71 H52.5 A1.5,1.5 0 0 1 51,69.5 V65.5 A1.5,1.5 0 0 1 52.5,64 Z M67.5,64 H71.5 A1.5,1.5 0 0 1 73,65.5 V69.5 A1.5,1.5 0 0 1 71.5,71 H67.5 A1.5,1.5 0 0 1 66,69.5 V65.5 A1.5,1.5 0 0 1 67.5,64 Z" />
+</vector>

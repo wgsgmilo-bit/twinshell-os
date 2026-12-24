@@ -1,0 +1,14 @@
+# Local QA scripts and screenshots
+.qa/
+
+# Android build output and generated WebView assets
+android/build/
+android/assets/www/
+android/debug.keystore
+*.idsig
+
+# Python and editor / OS junk
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
